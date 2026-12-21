@@ -1,0 +1,448 @@
+{
+  "name": "AI Business Tier List 2027",
+  "version": "1.0.0",
+  "labels": {
+    "owner": "Onit's tier from the Reel. Fixed, never changed by the maths.",
+    "working": "working tier: a starting ranking from the five questions, change the scores with your own numbers"
+  },
+  "scoring": {
+    "scale": "each question 1 to 5, higher is always better for someone starting the business",
+    "questions": [
+      {
+        "key": "repeat",
+        "question": "Does it pay again without you rebuilding it?",
+        "weight": 3
+      },
+      {
+        "key": "budget",
+        "question": "Is the buyer's budget big enough?",
+        "weight": 2
+      },
+      {
+        "key": "speed",
+        "question": "How fast can you reach the first paid job?",
+        "weight": 2
+      },
+      {
+        "key": "delivery",
+        "question": "How little hiring or heavy delivery does each client need?",
+        "weight": 2
+      },
+      {
+        "key": "risk",
+        "question": "How low is the legal or trust risk?",
+        "weight": 3
+      }
+    ],
+    "percent_formula": "(weighted sum minus 12) divided by 48, times 100",
+    "cutoffs_percent": {
+      "S": 75,
+      "A": 65,
+      "B": 55,
+      "C": 45,
+      "D": "below 45"
+    }
+  },
+  "businesses": [
+    {
+      "id": "ai-implementation",
+      "name": "AI implementation (the AI makeover)",
+      "kind": "owner",
+      "tier": "S",
+      "scores": {
+        "repeat": 5,
+        "budget": 5,
+        "speed": 3,
+        "delivery": 3,
+        "risk": 4
+      },
+      "what_it_is": "Putting AI to work inside a company that knows nothing about AI: finding the jobs it can do, setting it up, and showing the team how to use it. Onit calls it an AI makeover.",
+      "pro": "It is what Onit's team does now for 8 figure companies (8 figure means yearly revenue in the tens of millions of dollars). They have the budget and the repeat work.",
+      "con": "Trust comes one job at a time, which makes the next job easier to sell.",
+      "who_pays": "Established companies with real budgets, usually the owner or a department head.",
+      "first_job": "A small, clearly bounded job, such as taking one repeated task off a team's desk and showing them how it runs.",
+      "check_before": "Can you run one job from start to finish, and explain it to someone who has never used AI?",
+      "risk": "The first job is where trust is won or lost, so a messy first job slows every sale after it."
+    },
+    {
+      "id": "software-building",
+      "name": "Software building",
+      "kind": "owner",
+      "tier": "A",
+      "scores": {
+        "repeat": 2,
+        "budget": 5,
+        "speed": 3,
+        "delivery": 4,
+        "risk": 5
+      },
+      "what_it_is": "Building custom apps and tools for a company that pays today for software that does not fit how it works.",
+      "pro": "Companies overpaying for software that does not fit will pay for something made for them, and AI coding tools like Claude Code or Codex (assistants that write software from plain instructions) make building very fast.",
+      "con": "Every project starts from zero.",
+      "who_pays": "Companies paying for software that does not fit their work.",
+      "first_job": "One small internal tool that replaces a spreadsheet or a workaround the team uses every day.",
+      "check_before": "Can you build and look after a small app, and will you fix it after you hand it over?",
+      "risk": "Without a plan for fixes and updates, you end up on call for apps you already finished."
+    },
+    {
+      "id": "ai-automation-agency",
+      "name": "Full AI automation agency",
+      "kind": "owner",
+      "tier": "B",
+      "scores": {
+        "repeat": 5,
+        "budget": 3,
+        "speed": 3,
+        "delivery": 1,
+        "risk": 4
+      },
+      "what_it_is": "A company that sells AI automations to many clients on a monthly plan and keeps them running.",
+      "pro": "It sells those automations monthly, so the income repeats.",
+      "con": "You need to hire developers, sell and deliver for every client.",
+      "who_pays": "Small and mid sized businesses on a monthly plan.",
+      "first_job": "One automation for one client, sold with a monthly price for keeping it running.",
+      "check_before": "Who builds, who sells and who answers client messages once you have several clients?",
+      "risk": "Growth means hiring people before the money arrives."
+    },
+    {
+      "id": "custom-automations",
+      "name": "Custom automations (n8n or Make.com)",
+      "kind": "owner",
+      "tier": "C",
+      "scores": {
+        "repeat": 1,
+        "budget": 3,
+        "speed": 5,
+        "delivery": 3,
+        "risk": 4
+      },
+      "what_it_is": "Building workflows that pass information between the tools a company already uses, with tools like n8n and Make.com (apps where you join steps together on a screen).",
+      "pro": "They are quick to build, and a company can see the result fast.",
+      "con": "You sell hours, so when the build ends the income ends.",
+      "who_pays": "Small and mid sized companies that want two or three of their tools to talk to each other.",
+      "first_job": "One workflow that moves information between two tools they already use, like new form answers into their customer list.",
+      "check_before": "Can you offer a monthly care plan, so the income does not stop when the build does?",
+      "risk": "The income stops when the build stops, so you always need the next sale."
+    },
+    {
+      "id": "ai-receptionist",
+      "name": "AI receptionist",
+      "kind": "owner",
+      "tier": "C",
+      "scores": {
+        "repeat": 3,
+        "budget": 2,
+        "speed": 4,
+        "delivery": 4,
+        "risk": 3
+      },
+      "what_it_is": "An AI voice that answers a shop's phone, answers common questions and sends the owner a message about the call.",
+      "pro": "It answers a shop's phone, and owners get the value instantly.",
+      "con": "Small shops mean low budget clients.",
+      "who_pays": "Small shops and local service businesses that miss calls.",
+      "first_job": "Set it up on one shop's phone line for the hours the owner cannot answer.",
+      "check_before": "Check the recording and consent rules for your state before you record or write down any call.",
+      "risk": "Low budgets mean you need many shops, which means a lot of selling."
+    },
+    {
+      "id": "ai-cold-calling",
+      "name": "AI cold calling",
+      "kind": "owner",
+      "tier": "D",
+      "scores": {
+        "repeat": 3,
+        "budget": 3,
+        "speed": 3,
+        "delivery": 4,
+        "risk": 1
+      },
+      "what_it_is": "An AI voice that phones strangers on behalf of a client to find new customers.",
+      "pro": "An AI phones strangers for clients, and you only set it up once.",
+      "con": "The FCC treats AI voices like robocalls, and people can sue for up to $1,500 a call.",
+      "who_pays": "Businesses that want new customers from phone calls.",
+      "first_job": "A pilot that only calls people who have clearly agreed to be called, which shrinks the market a lot.",
+      "check_before": "Do you have permission from every person you call, and have you read the FCC ruling and your state rules (see docs/SOURCES.md)?",
+      "risk": "A call without the right permission can mean a lawsuit for each call."
+    },
+    {
+      "id": "ai-workshops",
+      "name": "AI workshops and team training",
+      "kind": "working",
+      "tier": "A",
+      "scores": {
+        "repeat": 2,
+        "budget": 4,
+        "speed": 4,
+        "delivery": 4,
+        "risk": 5
+      },
+      "what_it_is": "Live sessions that teach a company's team how to use AI tools for their own daily work.",
+      "pro": "You teach it yourself, so there is little to build or hire for, and a company can book a new team.",
+      "con": "A workshop is a one time event, so the income stops unless you turn it into a repeat program.",
+      "who_pays": "Company owners or department heads who want their team to stop guessing.",
+      "first_job": "A single session for one team on one real task they do every week.",
+      "check_before": "Can you show each person something that works on their own task before the session ends?",
+      "risk": "People leave excited but change nothing, so the company never books you again."
+    },
+    {
+      "id": "ai-support-agents",
+      "name": "AI customer support agents",
+      "kind": "working",
+      "tier": "B",
+      "scores": {
+        "repeat": 4,
+        "budget": 3,
+        "speed": 3,
+        "delivery": 3,
+        "risk": 3
+      },
+      "what_it_is": "AI that answers a company's customer questions by email or chat, and hands the harder ones to a person.",
+      "pro": "Support never stops, so a company keeps paying for it every month.",
+      "con": "A wrong answer goes straight to a customer, so you need a careful handoff to a person and regular checking.",
+      "who_pays": "Companies with a steady flow of repeat customer questions.",
+      "first_job": "Answer the most common repeat questions for one company and pass everything else to a person.",
+      "check_before": "Is there a written source of truth the AI must stick to, and a clear point where a person takes over?",
+      "risk": "A confident wrong answer about refunds, prices or promises."
+    },
+    {
+      "id": "ai-content-repurposing",
+      "name": "AI content repurposing for businesses",
+      "kind": "working",
+      "tier": "B",
+      "scores": {
+        "repeat": 4,
+        "budget": 2,
+        "speed": 4,
+        "delivery": 3,
+        "risk": 4
+      },
+      "what_it_is": "Turning one long video or article a company already has into many short posts for their channels.",
+      "pro": "A company that already makes content needs posts every week, so a monthly plan fits.",
+      "con": "Marketing budgets are often small and many people sell this, so it is hard to charge well.",
+      "who_pays": "Founders and small marketing teams who record content but do not post it everywhere.",
+      "first_job": "One month of posts cut from one recording the client already has.",
+      "check_before": "Is there an approval step, so nothing posts until a person has read it?",
+      "risk": "Posts that sound generic make the client's brand look bad."
+    },
+    {
+      "id": "ai-hiring-screens",
+      "name": "AI hiring screens",
+      "kind": "working",
+      "tier": "D",
+      "scores": {
+        "repeat": 3,
+        "budget": 3,
+        "speed": 3,
+        "delivery": 3,
+        "risk": 1
+      },
+      "what_it_is": "AI that reads job applications and sorts or ranks candidates for a company.",
+      "pro": "Companies that hire a lot spend hours reading applications, so saving that time is easy to explain.",
+      "con": "Decisions about who gets a job affect real people, and one unfair result can hurt a person and the company, so you must check the rules where you and your client are.",
+      "who_pays": "Companies with many applicants, usually HR or the owner.",
+      "first_job": "A tool that only summarises applications for a person to read, and never rejects anyone alone.",
+      "check_before": "Check your local rules on automated hiring decisions, and keep a person making every final choice.",
+      "risk": "Unfair or biased screening, and legal trouble that lands on your client and on you."
+    },
+    {
+      "id": "ai-bookkeeping-prep",
+      "name": "AI bookkeeping prep",
+      "kind": "working",
+      "tier": "C",
+      "scores": {
+        "repeat": 5,
+        "budget": 3,
+        "speed": 3,
+        "delivery": 2,
+        "risk": 2
+      },
+      "what_it_is": "AI that sorts receipts and bank lines into categories, so a bookkeeper or accountant can finish the books faster.",
+      "pro": "The work comes back every month and never stops.",
+      "con": "Money records must be right, and accountants often want to do this part themselves, so trust is slow to win.",
+      "who_pays": "Small businesses and bookkeeping firms.",
+      "first_job": "Sort one month of receipts into categories and hand a clean sheet to the bookkeeper.",
+      "check_before": "Who checks every line before it counts, and where is the financial data stored?",
+      "risk": "A wrong category, or a leaked bank record."
+    },
+    {
+      "id": "ai-lead-databases",
+      "name": "Lead databases and enrichment",
+      "kind": "working",
+      "tier": "C",
+      "scores": {
+        "repeat": 3,
+        "budget": 3,
+        "speed": 4,
+        "delivery": 4,
+        "risk": 2
+      },
+      "what_it_is": "Building lists of businesses or people a company could sell to, with contact details filled in using AI and data tools.",
+      "pro": "Companies always need leads, and a list is simple to explain and quick to deliver.",
+      "con": "You must check where each contact comes from and how you are allowed to use it, and most clients want a one time list.",
+      "who_pays": "Sales teams and agencies that need names to contact.",
+      "first_job": "A list for one type of business in one city, checked by hand before it is delivered.",
+      "check_before": "Where does each contact come from, and are those people allowed to be contacted this way?",
+      "risk": "Bad data, or data collected in a way that is not allowed, which your client then uses."
+    },
+    {
+      "id": "ai-ad-creative",
+      "name": "AI ad creative",
+      "kind": "working",
+      "tier": "C",
+      "scores": {
+        "repeat": 3,
+        "budget": 3,
+        "speed": 4,
+        "delivery": 3,
+        "risk": 3
+      },
+      "what_it_is": "Making many versions of ad images, short videos and ad text for a company to test.",
+      "pro": "Ads need fresh versions all the time, and testing more versions is something marketers already want.",
+      "con": "Ad platforms and customers react badly to fake looking or misleading ads, and results depend on the client's offer, not on your files.",
+      "who_pays": "Brands and agencies running paid ads.",
+      "first_job": "A batch of ad versions for one product, ready for the client to test.",
+      "check_before": "Does every ad show only what the product really is and does?",
+      "risk": "Ads that claim things the product cannot do."
+    },
+    {
+      "id": "ai-website-chatbots",
+      "name": "AI chatbots on a company website",
+      "kind": "working",
+      "tier": "C",
+      "scores": {
+        "repeat": 2,
+        "budget": 2,
+        "speed": 4,
+        "delivery": 4,
+        "risk": 4
+      },
+      "what_it_is": "Putting a chat box on a company's website that answers visitors and collects their details.",
+      "pro": "It is quick to set up, and the company can watch it work on their own site.",
+      "con": "Many tools do this for free or very cheaply, so companies pay little and leave easily.",
+      "who_pays": "Small businesses with a website and nobody answering visitors.",
+      "first_job": "A chat box that answers the top questions from the company's own pages and collects a name and email.",
+      "check_before": "Does the chatbot answer only from the company's real information, and say so when it does not know?",
+      "risk": "A bot that makes up an answer in front of a customer."
+    },
+    {
+      "id": "ai-voice-qualification",
+      "name": "AI voice agents for lead qualification",
+      "kind": "working",
+      "tier": "C",
+      "scores": {
+        "repeat": 4,
+        "budget": 3,
+        "speed": 2,
+        "delivery": 3,
+        "risk": 3
+      },
+      "what_it_is": "An AI that answers calls from people who just asked a company for a quote, asks a few questions, and passes the good ones to a person. It only handles people who contacted the company first.",
+      "pro": "A fast answer to a new enquiry helps a company keep people who just asked.",
+      "con": "It has to connect to the company's sales tools and process, so setup is slower, and you must check the call rules.",
+      "who_pays": "Home service and local sales companies that pay for leads.",
+      "first_job": "Answer new enquiry calls after hours for one company and log the answers in a sheet.",
+      "check_before": "Decide how you will tell callers it is an AI, and check the recording and consent rules where you and the caller are.",
+      "risk": "Breaking call or recording rules you did not check, and one bad call making the company look bad."
+    },
+    {
+      "id": "ai-contractor-proposals",
+      "name": "AI proposal and quote writing for contractors",
+      "kind": "working",
+      "tier": "B",
+      "scores": {
+        "repeat": 3,
+        "budget": 2,
+        "speed": 4,
+        "delivery": 4,
+        "risk": 4
+      },
+      "what_it_is": "AI that turns a contractor's job notes into a clear quote or proposal document.",
+      "pro": "Contractors often dislike writing quotes, and sending one fast is easy to see the value of.",
+      "con": "Contractors are busy and often have small budgets, and prices change job by job, so a person must check every number.",
+      "who_pays": "Small contractors and trades companies.",
+      "first_job": "A template and a flow that turns a voice note into a draft quote the contractor checks.",
+      "check_before": "Does the contractor check every price and scope line before it goes out?",
+      "risk": "A wrong price in a quote that was already sent."
+    },
+    {
+      "id": "ai-back-office-documents",
+      "name": "AI back office document processing",
+      "kind": "working",
+      "tier": "A",
+      "scores": {
+        "repeat": 5,
+        "budget": 4,
+        "speed": 3,
+        "delivery": 3,
+        "risk": 3
+      },
+      "what_it_is": "AI that reads invoices, forms or contracts and puts the key details into a company's systems.",
+      "pro": "The paperwork keeps arriving every month, and companies already pay people to do it by hand.",
+      "con": "Setup means connecting to private company systems, and mistakes in money or legal documents are costly.",
+      "who_pays": "Mid sized companies and firms with piles of repeat paperwork.",
+      "first_job": "One kind of document, such as supplier invoices, read into a sheet that a person checks.",
+      "check_before": "How is private data protected, and who signs off on each batch?",
+      "risk": "A misread number that nobody catches."
+    },
+    {
+      "id": "ai-appointment-reminders",
+      "name": "AI appointment reminders and no show recovery",
+      "kind": "working",
+      "tier": "B",
+      "scores": {
+        "repeat": 4,
+        "budget": 2,
+        "speed": 5,
+        "delivery": 4,
+        "risk": 3
+      },
+      "what_it_is": "Messages that remind customers of their appointments and invite people who missed one to book again.",
+      "pro": "Missed appointments cost a business money, and the fix is easy to understand.",
+      "con": "Each business is small, so you need many, and you must check the texting rules before you send anything (start with docs/SOURCES.md).",
+      "who_pays": "Clinics, salons and service businesses that run on bookings.",
+      "first_job": "Reminder messages for one business's calendar, and a rebook message for people who missed.",
+      "check_before": "Does your client have permission to text each person, and can people opt out easily?",
+      "risk": "Messaging people without their permission."
+    },
+    {
+      "id": "ai-review-replies",
+      "name": "AI review requests and reputation replies",
+      "kind": "working",
+      "tier": "C",
+      "scores": {
+        "repeat": 3,
+        "budget": 1,
+        "speed": 5,
+        "delivery": 4,
+        "risk": 3
+      },
+      "what_it_is": "Asking happy customers for reviews, and drafting replies to the reviews a business gets.",
+      "pro": "It is easy to explain and quick to set up, and local businesses care about their reviews.",
+      "con": "Local businesses spend little, and replies must sound like the owner or customers notice.",
+      "who_pays": "Local businesses.",
+      "first_job": "Draft replies to a business's recent reviews for the owner to approve.",
+      "check_before": "Does the owner approve every public reply before it posts?",
+      "risk": "A reply that sounds robotic or gets a detail wrong in public."
+    },
+    {
+      "id": "ai-seo-content",
+      "name": "AI SEO content",
+      "kind": "working",
+      "tier": "D",
+      "scores": {
+        "repeat": 3,
+        "budget": 2,
+        "speed": 3,
+        "delivery": 3,
+        "risk": 2
+      },
+      "what_it_is": "Writing articles for a company's website, so it shows up when people search.",
+      "pro": "Good content can keep working in search over time, and companies understand why they want visitors.",
+      "con": "Results take a long time, search engines can change how they treat pages, and you cannot promise a ranking.",
+      "who_pays": "Companies that want more visitors from search.",
+      "first_job": "A few useful articles on subjects the company really knows, edited by a person.",
+      "check_before": "Read the search engine's own published guidance on AI content, and have someone who knows the topic edit every page.",
+      "risk": "Low quality pages that do not rank and may hurt the site."
+    }
+  ]
+}
